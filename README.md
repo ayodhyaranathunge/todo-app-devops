@@ -371,3 +371,15 @@ The current architecture is designed for future scalability.
 ## 23. Conclusion
 
 Task Manager Pro demonstrates the integration of frontend application development with modern DevOps practices. Through Git-based version control, GitFlow branching, GitHub Actions CI/CD automation, Netlify deployment, and Docker containerization, the project showcases a structured approach to software development and delivery.
+## Application Screenshots
+
+### 1. Home Page
+![Home Page](Screenshots/home.png)
+
+### 2. Login Page
+![Login Page](Screenshots/login.png)
+
+### 3. Task Manager Page
+![Task Manager](Screenshots/task-manager.png)
+
+---
