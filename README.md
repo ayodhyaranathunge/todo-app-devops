@@ -1,262 +1,373 @@
-Group Information Student 1: R.M.Ayodhya Poojani - ITBNM-2313-0056 - Role: DevOps Engineer
+# Task Manager Pro – DevOps Project
 
-Student 2: Prasadika Bandara - ITBNM-2313-0006 - Role: Full Stack Developer
+## 1. Group Information
 
-// Project Description
+### Student 1
+- **Name:** R.M. Ayodhya Poojani
+- **Student ID:** ITBNM-2313-0056
+- **Role:** DevOps Engineer
 
-Task Manager Pro is a robust, professional-grade Task Management Application developed to optimize daily productivity. The applicatiogit n integrates a dynamic interactive calendar, real-time task filtering, and persistent data synchronization for user profiles and images using LocalStorage. Beyond its core functionality, the project showcases an industry-standard DevOps architecture, featuring a multi-branch Git strategy, automated CI/CD pipelines via GitHub Actions, and seamless cloud deployment. It bridges the gap between sophisticated frontend design and automated software delivery workflows.
+### Student 2
+- **Name:** Prasadika Bandara
+- **Student ID:** ITBNM-2313-0006
+- **Role:** Full Stack Developer
 
-// Live Deployment 🔗 Live URL: https://singular-sherbet-87d0f6.netlify.app/
+---
 
-// Technologies Used **Frontend: HTML5, CSS3, JavaScript (ES6+)
+## 2. Project Description
 
-**DevOps: GitHub Actions (CI/CD)
+Task Manager Pro is a robust, professional-grade Task Management Application developed to optimize daily productivity.
 
-**Deployment: Netlify
+The application integrates a dynamic interactive calendar, real-time task filtering, and persistent data synchronization for user profiles and images using LocalStorage.
 
-**Version Control: Git with Branching Strategy
+Beyond its core functionality, the project showcases an industry-standard DevOps architecture, featuring a multi-branch Git strategy, automated CI/CD pipelines via GitHub Actions, and seamless cloud deployment.
 
-//Features Dynamic Calendar: View and select dates to manage specific daily tasks.
+It bridges the gap between sophisticated frontend design and automated software delivery workflows.
 
-Persistent Storage: User profiles (Name, Email, Photo) and Tasks remain saved even after page reloads using LocalStorage.
+---
 
-Professional Dark Mode: Optimized dark theme that adapts across all pages (excluding Signup).
+## 3. Live Deployment
 
-Custom Notifications: Professional Modal-based alerts for system actions instead of browser default popups.
+**Live URL:** https://singular-sherbet-87d0f6.netlify.app/
 
-Security Actions: Simulated security features like App Lock and Data Protection with real-time feedback.
+---
 
-// Branch Strategy We strictly followed the GitFlow branching model for this project:
+## 4. Technologies Used
 
-main: Production-ready code only.
+- **Frontend:** HTML5, CSS3, JavaScript (ES6+)
+- **DevOps:** GitHub Actions (CI/CD)
+- **Deployment:** Netlify
+- **Version Control:** Git with Branching Strategy
 
-develop: Integration branch for features.
+---
 
-feature/*: Individual branches for specific feature development .
+## 5. Application Features
 
-// Individual Contributions 👩‍🦰R.M.Ayodhya Poojani (DevOps Engineer)
+### 5.1 Dynamic Calendar
+View and select dates to manage specific daily tasks.
 
-*Initialized repository structure and branch management (main, develop).
+### 5.2 Persistent Storage
+User profiles (Name, Email, Photo) and tasks remain saved even after page reloads using LocalStorage.
 
-*Configured .github/workflows/ci.yml for automated code testing.
+### 5.3 Professional Dark Mode
+An optimized dark theme that adapts across all pages (excluding Signup).
 
-*Implemented production deployment pipeline via GitHub Actions.
+### 5.4 Custom Notifications
+Professional modal-based alerts for system actions instead of browser default popups.
 
-*Successfully resolved an intentional Merge Conflict between feature branches.
+### 5.5 Security Actions
+Simulated security features such as App Lock and Data Protection with real-time feedback.
 
-👩‍🦰Prasadika Bandara (Full Stack Developer)
+---
 
-*Developed the core Task Management logic and Dynamic Calendar.
+## 6. Git Branching Strategy
 
-*Implemented LocalStorage persistence for Profile Data and Images.
+We strictly followed the GitFlow branching model for this project.
 
-*Designed the responsive UI and professional Dark Mode theme.
+- **main:** Production-ready code only.
+- **develop:** Integration branch for features.
+- **feature/*:** Individual branches for specific feature development.
 
-*Integrated Custom Modal Alerts across all application modules.
+---
 
-// Setup Instructions Prerequisites *Git installed
+## 7. Individual Contributions
 
-*A modern web browser
+### 7.1 R.M. Ayodhya Poojani – DevOps Engineer
 
-//Installation
+- Initialized repository structure and branch management (main, develop).
+- Configured `.github/workflows/ci.yml` for automated code testing.
+- Implemented the production deployment pipeline via GitHub Actions.
+- Successfully resolved an intentional merge conflict between feature branches.
 
-#. Clone the repository git clone https:https://github.com/ayodhyaranathunge/todo-app-devops.git
+### 7.2 Prasadika Bandara – Full Stack Developer
 
-#. Navigate to project directory cd [todo-app-devops]
+- Developed the core Task Management logic and Dynamic Calendar.
+- Implemented LocalStorage persistence for Profile Data and Images.
+- Designed the responsive UI and professional Dark Mode theme.
+- Integrated Custom Modal Alerts across all application modules.
 
-#.Open the application #.Since this is a static site, you can simply open index.html #.or use Live Server in VS Code.
+---
 
-// Deployment Process Our CI/CD pipeline works as follows:
+## 8. Setup Instructions
 
-1.Continuous Integration: Every push to the develop branch triggers a CI build to verify code integrity.
+### 8.1 Prerequisites
 
-2.Continuous Deployment: Merging develop into main automatically triggers a production build and deploys the latest version to the Live URL.
+Before running the application, ensure that the following are installed:
 
-// Build Status CI Pipeline: Passing
+- Git
+- A modern web browser
 
-Production Deploy: Active
+### 8.2 Installation
 
-Real-World Problem & Solution
+**Step 1: Clone the Repository**
 
-The Real-World Problem
-In today's fast-paced world, people often struggle with "Information Overload" and a lack of organized structure in their daily lives. Many individuals find it difficult to balance their professional tasks with personal financial management, leading to:
+```bash
+git clone https://github.com/ayodhyaranathunge/todo-app-devops.git
+```
 
-Reduced Productivity: Forgetting deadlines and failing to prioritize important tasks.
+**Step 2: Navigate to the Project Directory**
 
-Financial Stress: Losing track of daily expenses and failing to meet long-term savings goals.
+```bash
+cd todo-app-devops
+```
 
-Mental Clutter: The stress of manually remembering numerous small details without a centralized digital assistant.
+**Step 3: Open the Application**
 
-How Our App Solves This Problem Our Expense Tracker & To-Do App provides a unified digital solution to bridge the gap between task management and financial planning:
-Integrated Productivity: By combining a calendar-based Task Manager with a To-Do list, users can visualize their schedule and ensure no deadline is missed.
+Since this is a static website, you can simply open `index.html` in a modern web browser or use Live Server in VS Code.
 
-Visual Financial Insights: Instead of just recording numbers, the app uses dynamic charts to show users exactly where their money is going, making it easier to identify and cut unnecessary costs.
+---
 
-Goal-Driven Savings: The Savings Planner empowers users to set specific financial targets (like buying a laptop) and provides a visual progress bar, turning abstract goals into achievable milestones.
+## 9. Deployment Process
 
-Real-Time Collaboration & Accessibility: Built with a modern DevOps pipeline, the app ensures that user data is always synchronized and the latest features are deployed instantly for a seamless experience across all devices.
+Our CI/CD pipeline works as follows:
 
-📄 Project Development – Issues & Solutions 1.Issue: Changes Not Showing on Netlify
+### 9.1 Continuous Integration (CI)
 
-Problem: Even after updating the code, the deployed website on Netlify showed the old output.
+Every push to the `develop` branch triggers a CI build to verify code integrity.
 
-Reason: The updated code was not pushed to the main branch, which Netlify uses for deployment.
+### 9.2 Continuous Deployment (CD)
 
-Solution: All changes were committed and pushed to the main branch using Git. After pushing, Netlify automatically redeployed the site.
+Merging `develop` into `main` automatically triggers a production build and deploys the latest version to the live URL.
 
-2.Issue: Working on the Wrong Git Branch
+---
 
-Problem: Sometimes changes were made in a feature branch, but Netlify did not update.
+## 10. Build Status
 
-Reason: Netlify only tracks the main branch, not feature branches.
+- **CI Pipeline:** Passing
+- **Production Deploy:** Active
 
-Solution: Changes were merged into the main branch before pushing. Branch status was always checked using git branch.
+---
 
-3.Issue: Git Push Rejected Error
+## 11. Real-World Problem & Solution
 
-Problem: Git showed a “non-fast-forward” error when pushing changes.
+### 11.1 The Real-World Problem
 
-Reason: The local branch was behind the remote repository.
+In today's fast-paced world, people often struggle with "Information Overload" and a lack of organized structure in their daily lives.
 
-Solution: The latest changes were pulled from the remote repository before pushing again.
+Many individuals find it difficult to balance their professional tasks with personal financial management, leading to:
 
-4.Issue: Terminal Commands Not Working
+- **Reduced Productivity:** Forgetting deadlines and failing to prioritize important tasks.
+- **Financial Stress:** Losing track of daily expenses and failing to meet long-term savings goals.
+- **Mental Clutter:** The stress of manually remembering numerous small details without a centralized digital assistant.
 
-Problem: Some Git commands did not work in the terminal.
+### 11.2 How Our App Solves This Problem
 
-Reason: The terminal was not opened in the correct project folder or Git Bash was not used.
+Our Expense Tracker & To-Do App provides a unified digital solution to bridge the gap between task management and financial planning.
 
-Solution: The terminal was opened inside VS Code and the correct folder was confirmed using ls or dir.
+- **Integrated Productivity:** By combining a calendar-based Task Manager with a To-Do list, users can visualize their schedule and ensure no deadline is missed.
+- **Visual Financial Insights:** Instead of just recording numbers, the app uses dynamic charts to show users exactly where their money is going, making it easier to identify and cut unnecessary costs.
+- **Goal-Driven Savings:** The Savings Planner empowers users to set specific financial targets (like buying a laptop) and provides a visual progress bar, turning abstract goals into achievable milestones.
+- **Real-Time Collaboration & Accessibility:** Built with a modern DevOps pipeline, the app ensures that user data is always synchronized and the latest features are deployed instantly for a seamless experience across all devices.
 
+---
 
-**To-Do Application with Docker Containerization**
+## 12. Project Development – Issues & Solutions
 
-* Project Overview
+### Issue 1: Changes Not Showing on Netlify
 
-This project involves containerizing a frontend To-Do application using Docker as part of the DevOps Assignment 2. The implementation focuses on ensuring environment consistency, security best practices (non-root execution), and performance optimization through lightweight Alpine-based images.
+**Problem:** Even after updating the code, the deployed website on Netlify showed the old output.
 
+**Reason:** The updated code was not pushed to the `main` branch, which Netlify uses for deployment.
 
-* Prerequisites
+**Solution:** All changes were committed and pushed to the `main` branch using Git. After pushing, Netlify automatically redeployed the site.
 
-Before running this application, ensure have the following installed:
+### Issue 2: Working on the Wrong Git Branch
 
-1.Docker Desktop: https://www.docker.com/products/docker-desktop/
-2.Git: https://git-scm.com/install/ (For repository cloning and version control )
+**Problem:** Sometimes changes were made in a feature branch, but Netlify did not update.
 
+**Reason:** Netlify only tracks the `main` branch, not feature branches.
 
-* Technical Architecture
+**Solution:** Changes were merged into the `main` branch before pushing. Branch status was always checked using `git branch`.
 
-1.Base Image: nginxinc/nginx-unprivileged:1.25-alpine (Selected for its minimal size and non-root security profile) 
-2.Orchestration: Docker Compose (defines services, networks, and health checks) 
-3.Networking: Custom isolated bridge network (todo-app-network) 
-4.Security: Runs as a non-root user (UID 101) to follow the principle of least privilege 
+### Issue 3: Git Push Rejected Error
 
+**Problem:** Git showed a "non-fast-forward" error when pushing changes.
 
-* Getting Started (Build and Run)
-Follow these steps to build and run the containerized application using a single command:
+**Reason:** The local branch was behind the remote repository.
 
-**1. Clone the Repository:**
+**Solution:** The latest changes were pulled from the remote repository before pushing again.
 
-//command//
-    git clone https://github.com/ayodhyaranathunge/todo-app-devops.git
-    cd todo-app-devops
+### Issue 4: Terminal Commands Not Working
 
-**2. Build and Start the Containers:**
+**Problem:** Some Git commands did not work in the terminal.
 
-//command//
+**Reason:** The terminal was not opened in the correct project folder or Git Bash was not used.
 
+**Solution:** The terminal was opened inside VS Code, and the correct folder was confirmed using `ls` or `dir`.
+
+---
+
+# Docker Containerization – DevOps Assignment 2
+
+## 13. Project Overview
+
+This project involves containerizing a frontend To-Do application using Docker as part of the DevOps Assignment 2.
+
+The implementation focuses on ensuring environment consistency, security best practices (non-root execution), and performance optimization through lightweight Alpine-based images.
+
+---
+
+## 14. Docker Prerequisites
+
+Before running this application, ensure that the following are installed:
+
+1. **Docker Desktop:** https://www.docker.com/products/docker-desktop/
+2. **Git:** https://git-scm.com/install/ (For repository cloning and version control)
+
+---
+
+## 15. Technical Architecture
+
+1. **Base Image:** `nginxinc/nginx-unprivileged:1.25-alpine` (Selected for its minimal size and non-root security profile).
+2. **Orchestration:** Docker Compose (Defines services, networks, and health checks).
+3. **Networking:** Custom isolated bridge network (`todo-app-network`).
+4. **Security:** Runs as a non-root user (UID 101) to follow the principle of least privilege.
+
+---
+
+## 16. Getting Started – Build and Run
+
+Follow these steps to build and run the containerized application using a single command.
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/ayodhyaranathunge/todo-app-devops.git
+cd todo-app-devops
+```
+
+### Step 2: Build and Start the Containers
+
+```bash
 docker-compose up -d --build
+```
 
+### Step 3: Verify Installation
 
-**3. Verify Installation:**
 Check if the container is running and healthy:
+
+```bash
 docker ps
-Note: Wait for the status to show (healthy) (approximately 30 seconds).
+```
 
-**4. Access the App:**
+**Note:** Wait for the status to show `(healthy)` (approximately 30 seconds).
 
-Open  browser and go to:
- http://localhost:8080
+### Step 4: Access the Application
 
-##  Configuration
+Open your browser and go to:
+
+```text
+http://localhost:8080
+```
+
+---
+
+## 17. Docker Configuration
+
 The following environment variables and configurations are used:
-* **Port Mapping:** The application is exposed on host port "8080".
-* **Health Check:** Polling every 30s to ensure the Nginx server is responding
-* **.dockerignore:** Implemented to exclude node_modules, .git, and documentation files to optimize build context size
 
-##  Stopping the Application
-To stop the services and remove the custom network:
+- **Port Mapping:** The application is exposed on host port `8080`.
+- **Health Check:** Polling every 30 seconds to ensure the Nginx server is responding.
+- **.dockerignore:** Implemented to exclude `node_modules`, `.git`, and documentation files to optimize build context size.
 
+---
+
+## 18. Stopping the Application
+
+To stop the services and remove the custom network, execute:
+
+```bash
 docker-compose down
+```
 
-**Group Contributions**
+---
 
-1.R.M.Ayodhya Poojani-ITBNM-2313-0056(Devops engineer): Dockerfile creation, Container optimization, and Security implementation.
+## 19. Group Contributions – Docker Containerization
 
-2.Prasadika Bandara-ITBNM-2313-0006(Full stack developer): Docker Compose orchestration, Networking, and README documentation.
+### 19.1 R.M. Ayodhya Poojani – ITBNM-2313-0056 (DevOps Engineer)
 
-**Technical Implementation by Member 1**
+Dockerfile creation, container optimization, and security implementation.
+
+### 19.2 Prasadika Bandara – ITBNM-2313-0006 (Full Stack Developer)
+
+Docker Compose orchestration, networking, and README documentation.
+
+---
+
+## 20. Technical Implementation by Member 1
+
 As the Group Leader, Member 1 focused on creating a high-performance, secure, and optimized Docker image, ensuring the application follows industry-standard containerization patterns.
 
-1. Dockerfile Development & Layer Optimization
+### 20.1 Dockerfile Development & Layer Optimization
+
 Developed a production-ready Dockerfile designed for efficiency and speed.
 
-#.Base Image Selection: Utilized nginxinc/nginx-unprivileged:1.25-alpine to minimize the image footprint and reduce the attack surface.
+- **Base Image Selection:** Utilized `nginxinc/nginx-unprivileged:1.25-alpine` to minimize the image footprint and reduce the attack surface.
+- **Layer Caching:** Strategically ordered Dockerfile instructions (e.g., placing static file copies after dependency configurations) to maximize build cache efficiency and reduce subsequent build times.
+- **Multi-Stage Build (Planned):** Structured the build process to separate the development environment from the final production-ready artifact, ensuring no unnecessary build tools are included in the final image.
 
-#.Layer Caching: Strategically ordered Dockerfile instructions (e.g., placing static file copies after dependency configurations) to maximize build cache efficiency and reduce subsequent build times.
+### 20.2 Advanced Container Optimization
 
-#.Multi-Stage Build (Planned): Structured the build process to separate the development environment from the final production-ready artifact, ensuring no unnecessary build tools are included in the final image.
+Applied several techniques to optimize the container for performance and resource management.
 
-2. Advanced Container Optimization
-Applied several techniques to optimize the container for performance and resource management:
+- **Minimal Footprint:** By using the Alpine-based distribution, the final image size was reduced significantly compared to standard Linux distributions.
+- **Build Context Control:** Collaborated on defining the `.dockerignore` file to ensure only essential source files are sent to the Docker daemon, improving build performance.
+- **Dependency Management:** Streamlined the installation of application components to ensure that the container remains lightweight and performant.
 
-#.Minimal Footprint: By using the Alpine-based distribution, the final image size was reduced significantly compared to standard Linux distributions.
+### 20.3 Security Implementation (Hardening)
 
-#.Build Context Control: Collaborated on defining the .dockerignore file to ensure only essential source files are sent to the Docker daemon, improving build performance.
+Security was a primary focus, implementing the principle of least privilege throughout the container lifecycle.
 
-#.Dependency Management: Streamlined the installation of application components to ensure that the container remains lightweight and performant.
+- **Non-Root Execution:** Configured the container to run under a non-privileged user (UID 101) instead of the default root user. This prevents potential container breakout attacks from gaining host-level administrative access.
+- **Attack Surface Reduction:** Removed all non-essential shell utilities and packages from the production image to minimize potential vulnerabilities.
+- **Secret Management:** Ensured that no sensitive credentials or environment-specific configurations are hardcoded within the Dockerfile, utilizing environment variables for secure externalization.
 
-3. Security Implementation (Hardening)
-#.Security was a primary focus, implementing the principle of least privilege throughout the container lifecycle:
+---
 
-#.Non-Root Execution: Configured the container to run under a non-privileged user (UID 101) instead of the default root user. This prevents potential container breakout attacks from gaining host-level administrative access.
+## 21. Technical Implementation by Member 2
 
-#.Attack Surface Reduction: Removed all non-essential shell utilities and packages from the production image to minimize potential vulnerabilities.
-
-#.Secret Management: Ensured that no sensitive credentials or environment-specific configurations are hardcoded within the Dockerfile, utilizing environment variables for secure externalization.
-
-**Technical Implementation by Member 2**
 Member 2 was responsible for the orchestration, networking, and documentation phases of the project, ensuring the application is scalable, highly available, and securely networked.
 
-1. Docker Compose Orchestration
-#. Designed the docker-compose.yml file to manage the application lifecycle, enabling the entire stack to be deployed with a single command. This ensures environment consistency across different development, testing, and production setups.
+### 21.1 Docker Compose Orchestration
 
-#.Service Definition: Configured the todo-app service with appropriate build contexts and externalized configurations using environment variables.
+Designed the `docker-compose.yml` file to manage the application lifecycle, enabling the entire stack to be deployed with a single command.
 
-#.Automation: Streamlined the deployment process by integrating the Dockerfile with Compose for seamless orchestration.
+This ensures environment consistency across different development, testing, and production setups.
 
-#.Health Monitoring: Implemented automated health checks (polling the Nginx server every 30 seconds) to ensure container reliability and automatic recovery in case of failures.
+- **Service Definition:** Configured the `todo-app` service with appropriate build contexts and externalized configurations using environment variables.
+- **Automation:** Streamlined the deployment process by integrating the Dockerfile with Compose for seamless orchestration.
+- **Health Monitoring:** Implemented automated health checks (polling the Nginx server every 30 seconds) to ensure container reliability and automatic recovery in case of failures.
 
-2. Advanced Container Networking & Security
-Implemented a robust networking strategy to enhance isolation and minimize the application's attack surface:
+### 21.2 Advanced Container Networking & Security
 
-#.User-Defined Bridge Network: Created an isolated internal network named todo-app-network. By avoiding the "Default Bridge," we ensure that only explicitly defined services can communicate, preventing unauthorized lateral movement between containers.
+Implemented a robust networking strategy to enhance isolation and minimize the application's attack surface.
 
-#.Port Exposure & Mapping: Configured secure port forwarding by mapping Host Port 8080 to Container Port 8080. This restricts access to the Nginx server while maintaining internal service isolation.
+- **User-Defined Bridge Network:** Created an isolated internal network named `todo-app-network`. By avoiding the "Default Bridge," we ensure that only explicitly defined services can communicate, preventing unauthorized lateral movement between containers.
+- **Port Exposure & Mapping:** Configured secure port forwarding by mapping Host Port 8080 to Container Port 8080. This restricts access to the Nginx server while maintaining internal service isolation.
+- **Network Isolation:** This approach follows the principle of least privilege, ensuring that the containerized environment exposes only the minimum necessary services to the host machine.
 
-#.Network Isolation: This approach follows the principle of least privilege, ensuring that the containerized environment exposes only the minimum necessary services to the host machine.
+### 21.3 Scalability & Future-Proofing
 
+The current architecture is designed for future scalability.
 
-3. Scalability & Future-Proofing
-The current architecture is designed for future scalability:
+- **Multi-Service Readiness:** The Docker Compose configuration allows for the easy integration of additional services, such as a database (e.g., PostgreSQL or MongoDB) or a backend API, by simply defining them within the existing `todo-app-network`.
+- **Resource Management:** The orchestration setup is prepared for resource limits (CPU and memory constraints) to prevent resource contention as the application grows.
 
-#.Multi-Service Readiness: The Docker Compose configuration allows for the easy integration of additional services, such as a database (e.g., PostgreSQL or MongoDB) or a backend API, by simply defining them within the existing todo-app-network.
+### 21.4 Documentation & Quality Assurance
 
-#.Resource Management: The orchestration setup is prepared for resource limits (CPU and memory constraints) to prevent resource contention as the application grows.
+- **Technical Documentation:** Authored a professional `README.md` providing comprehensive prerequisites, build/run commands, and configuration options for end-users.
+- **Optimized Build Context:** Configured a `.dockerignore` file to exclude unnecessary files (like `node_modules` and `.git`), reducing image size and preventing sensitive data leakage.
 
-4. Documentation & Quality Assurance
+---
 
-#.Technical Documentation: Authored a professional README.md providing comprehensive prerequisites, build/run commands, and configuration options for end-users.
+## 22. Repository
 
-#.Optimized Build Context: Configured a .dockerignore file to exclude unnecessary files (like node_modules and .git), reducing image size and preventing sensitive data leakage.
+**GitHub Repository:** https://github.com/ayodhyaranathunge/todo-app-devops.git
 
+**Live Deployment:** https://singular-sherbet-87d0f6.netlify.app/
+
+---
+
+## 23. Conclusion
+
+Task Manager Pro demonstrates the integration of frontend application development with modern DevOps practices. Through Git-based version control, GitFlow branching, GitHub Actions CI/CD automation, Netlify deployment, and Docker containerization, the project showcases a structured approach to software development and delivery.
