@@ -374,7 +374,7 @@ Task Manager Pro demonstrates the integration of frontend application developmen
 ## Application Screenshots
 
 ### 1. Home Page
-![Home Page](Screenshots/home.png)
+![Home Page](Screenshots/Home%20Page.png)
 
 ### 2. Login Page
 ![Login Page](Screenshots/login.png)
@@ -383,3 +383,4 @@ Task Manager Pro demonstrates the integration of frontend application developmen
 ![Task Manager](Screenshots/task-manager.png)
 
 ---
+
